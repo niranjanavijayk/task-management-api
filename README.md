@@ -46,7 +46,7 @@ task-management-api/
 **Prerequisite:** [Go](https://go.dev/dl/) 1.21+
 
 ```bash
-git clone https://github.com/<your-username>/task-management-api.git
+git clone https://github.com/niranjanavijayk/task-management-api.git
 cd task-management-api
 go mod tidy
 go run ./cmd/server
