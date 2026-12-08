@@ -1,0 +1,13 @@
+# Binaries
+/bin/
+/server
+*.exe
+
+# Test / coverage output
+*.out
+coverage.html
+
+# IDE / OS files
+.idea/
+.vscode/
+.DS_Store
